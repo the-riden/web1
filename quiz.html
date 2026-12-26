@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Fate quiz | Mahmoud Kallel</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/quiz.js"></script>
+    </head>
+    <body>
+        <header>
+            <a class="name" href="index.html">Mahmoud Kallel</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="courses.html">Courses & projects</a></li>
+                    <li><a href="passions.html">Passions</a></li>
+                    <li><a href="quiz.html" class="current">Quiz</a></li>
+                    <li><a href="testimonial.html">IIT</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Fate quiz</h1>
+            <p>Ten questions about the Fate series and the history behind it.</p>
+            <form name="quizForm">
+                <fieldset>
+                    <legend>1. Who is the main character of Fate/stay night?</legend>
+                    <label><input type="radio" name="q0" value="1"> Shirou Emiya</label>
+                    <label><input type="radio" name="q0" value="0"> Shinji Matou</label>
+                    <label><input type="radio" name="q0" value="0"> Kiritsugu Emiya</label>
+                </fieldset>
+                <fieldset>
+                    <legend>2. What is the war in the series fought for?</legend>
+                    <label><input type="radio" name="q1" value="0"> The Philosopher's Stone</label>
+                    <label><input type="radio" name="q1" value="0"> The Ark of the Covenant</label>
+                    <label><input type="radio" name="q1" value="1"> The Holy Grail</label>
+                </fieldset>
+                <fieldset>
+                    <legend>3. How many Command Spells does a Master usually start with?</legend>
+                    <label><input type="radio" name="q2" value="0"> Five</label>
+                    <label><input type="radio" name="q2" value="1"> Three</label>
+                    <label><input type="radio" name="q2" value="0"> Seven</label>
+                </fieldset>
+                <fieldset>
+                    <legend>4. What is the true name of Saber in Fate/stay night?</legend>
+                    <label><input type="radio" name="q3" value="1"> Artoria Pendragon</label>
+                    <label><input type="radio" name="q3" value="0"> Jeanne d'Arc</label>
+                    <label><input type="radio" name="q3" value="0"> Nero Claudius</label>
+                </fieldset>
+                <fieldset>
+                    <legend>5. Which Servant does Rin Tohsaka summon in Fate/stay night?</legend>
+                    <label><input type="radio" name="q4" value="0"> Lancer</label>
+                    <label><input type="radio" name="q4" value="1"> Archer</label>
+                    <label><input type="radio" name="q4" value="0"> Rider</label>
+                </fieldset>
+                <fieldset>
+                    <legend>6. Which class is Sasaki Kojiro in Fate/stay night?</legend>
+                    <label><input type="radio" name="q5" value="0"> Berserker</label>
+                    <label><input type="radio" name="q5" value="0"> Caster</label>
+                    <label><input type="radio" name="q5" value="1"> Assassin</label>
+                </fieldset>
+                <fieldset>
+                    <legend>7. Which studio or group created the original visual novel?</legend>
+                    <label><input type="radio" name="q6" value="1"> Type-Moon</label>
+                    <label><input type="radio" name="q6" value="0"> Key</label>
+                    <label><input type="radio" name="q6" value="0"> Nitroplus</label>
+                </fieldset>
+                <fieldset>
+                    <legend>8. Which story is a prequel to Fate/stay night?</legend>
+                    <label><input type="radio" name="q7" value="0"> Fate/Extra</label>
+                    <label><input type="radio" name="q7" value="0"> Fate/Apocrypha</label>
+                    <label><input type="radio" name="q7" value="1"> Fate/Zero</label>
+                </fieldset>
+                <fieldset>
+                    <legend>9. History: which city had a great fire in AD 64, during Nero's reign?</legend>
+                    <label><input type="radio" name="q8" value="0"> Athens</label>
+                    <label><input type="radio" name="q8" value="1"> Rome</label>
+                    <label><input type="radio" name="q8" value="0"> Carthage</label>
+                </fieldset>
+                <fieldset>
+                    <legend>10. History: who is Sasaki Kojiro famous for duelling in 1612?</legend>
+                    <label><input type="radio" name="q9" value="1"> Miyamoto Musashi</label>
+                    <label><input type="radio" name="q9" value="0"> Oda Nobunaga</label>
+                    <label><input type="radio" name="q9" value="0"> Hattori Hanzo</label>
+                </fieldset>
+                <input type="button" value="See my score" onclick="checkQuiz()">
+            </form>
+            <textarea id="result" rows="13" readonly></textarea>
+        </main>
+        <footer>
+            <p>Mahmoud Kallel, Sfax, Tunisia. Web Programming I project, 2026–2027.</p>
+        </footer>
+    </body>
+</html>
